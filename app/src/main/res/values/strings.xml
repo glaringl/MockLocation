@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">定位修改器</string>
+    <string name="search_hint">搜索地点…</string>
+    <string name="btn_start_mock">开始模拟</string>
+    <string name="btn_stop_mock">停止模拟</string>
+    <string name="btn_my_location">使用说明</string>
+    <string name="btn_search">搜索</string>
+    <string name="label_latitude">纬度</string>
+    <string name="label_longitude">经度</string>
+    <string name="status_running">● 正在模拟定位</string>
+    <string name="status_stopped">○ 模拟已停止</string>
+    <string name="setup_title">设置指南</string>
+    <string name="setup_step1">1. 打开手机 设置 → 关于手机</string>
+    <string name="setup_step2">2. 连续点击「版本号」7次，开启开发者选项</string>
+    <string name="setup_step3">3. 返回设置 → 系统 → 开发者选项</string>
+    <string name="setup_step4">4. 找到「选择模拟位置信息应用」</string>
+    <string name="setup_step5">5. 选择「定位修改器」</string>
+    <string name="setup_step6">6. 返回本 App，开始使用</string>
+    <string name="btn_open_settings">打开开发者选项</string>
+    <string name="btn_got_it">知道了</string>
+    <string name="save_favorite">保存到收藏</string>
+</resources>

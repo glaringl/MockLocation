@@ -1,0 +1,36 @@
+# Android
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures
+.externalNativeBuild/
+.cxx/
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# OSMDroid tile cache
+osmdroid/
+
+# Gradle
+/app/build/
+/build/
+
+# IDE
+.idea/
+*.iws
+*.iml
+*.ipr
+.vscode/
+
+# Keystore
+*.jks
+*.keystore
+
+# Misc
+*.log
+*.tmp

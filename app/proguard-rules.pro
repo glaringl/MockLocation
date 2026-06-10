@@ -1,0 +1,14 @@
+# ProGuard rules for MockLocation app
+-keep class com.mocklocation.app.data.** { *; }
+-keepclassmembers class com.mocklocation.app.data.** { *; }
+-dontwarn org.osmdroid.**
+-keep class org.osmdroid.** { *; }
+-dontwarn okhttp3.**
+-keep class okhttp3.** { *; }
+-dontwarn okio.**
+-keepattributes Signature
+-keepattributes *Annotation*
+-dontwarn sun.misc.**
+-keep class com.google.gson.** { *; }
+-keep class com.mocklocation.app.util.NominatimResult { *; }
+-keep class com.mocklocation.app.util.NominatimAddress { *; }
